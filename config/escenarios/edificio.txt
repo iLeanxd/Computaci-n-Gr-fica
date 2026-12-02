@@ -1,0 +1,68 @@
+# Edificio de un piso - config/escenarios/edificio.txt
+# Medidas PROVISIONALES en metros. Reemplazar con las medidas de campo.
+#   medida <clave> <valor>
+# Texturas: una línea por parte. Rutas relativas a la raíz del proyecto.
+#   textura <parte> <archivo> [metros_por_repeticion] [opaco|recorte|mezcla]
+# metros_por_repeticion = cuántos metros reales cubre UNA copia de la imagen.
+# Si el archivo no existe, la parte se dibuja con su color base.
+
+medida anchoPasillo 3.0
+medida aulasPorLado 3
+medida largoAula 9.0
+medida profundidadAula 8.0
+medida altoPiso 3.4
+medida grosorMuro 0.2
+medida alturaZocalo 1.2
+medida anchoPuerta 1.0
+medida altoPuerta 2.2
+medida anchoPuertaPrincipal 2.4
+medida altoPuertaPrincipal 2.6
+medida salidaEmergencia 1
+medida anchoSalidaEmergencia 1.2
+medida ventanasPorAula 2
+medida anchoVentana 2.0
+medida alturaAntepecho 1.0
+medida alturaVentana 2.7
+medida pupitresFilas 6
+medida pupitresColumnas 6
+medida zonaSeguraDist 10.0
+
+# --- Pisos y techo ---
+textura piso_pasillo    Texturas/pisos/terrazo.jpg           1.0
+textura piso_aula       Texturas/pisos/piso_aula.jpg         1.0
+textura techo           Texturas/techos/concreto.jpg         2.0
+
+# --- Paredes ---
+textura pared_alta      Texturas/paredes/pared_alta.jpg      2.0
+textura pared_baja      Texturas/paredes/pared_baja.jpg      2.0
+textura fachada         Texturas/paredes/fachada.jpg         2.0
+
+# --- Puertas, vidrio y metal ---
+textura puerta_madera   Texturas/puertas/madera.jpg          1.0
+textura marco_aluminio  Texturas/metales/aluminio.jpg        0.5
+textura vidrio          Texturas/vidrio/vidrio.png           1.0 mezcla
+
+# --- Mobiliario ---
+textura pizarra         Texturas/muebles/pizarra.jpg         1.0
+textura armario         Texturas/muebles/armario.jpg         1.0
+textura tacho           Texturas/muebles/tacho.jpg           1.0
+textura banca_madera    Texturas/muebles/banca_madera.jpg    0.5
+textura pupitre_madera  Texturas/muebles/pupitre_madera.jpg  0.5
+textura pupitre_metal   Texturas/muebles/pupitre_metal.jpg   0.3
+
+# --- Murales, placas y plano (fotos reales, una imagen por cartel) ---
+textura mural_informatica   Texturas/murales/mural_informatica.jpg   1.0 opaco
+textura placas_promociones  Texturas/murales/placas_promociones.jpg  1.0 opaco
+textura mural_escuela       Texturas/murales/mural_escuela.jpg       1.0 opaco
+textura plano_pabellon      Texturas/murales/plano_pabellon.jpg      1.0 opaco
+
+# --- Señales de emergencia (se estiran al tamaño del cartel; 1 imagen por cartel) ---
+textura senal_salida_principal  Texturas/senaleticas/salida.png          1.0 recorte
+textura senal_salida_posterior  Texturas/senaleticas/salida.png          1.0 recorte
+textura senal_salida_flecha     Texturas/senaleticas/salida_flecha.png   1.0 recorte
+textura senal_aforo_O1          Texturas/senaleticas/aforo.png           1.0 recorte
+textura senal_aforo_E1          Texturas/senaleticas/aforo.png           1.0 recorte
+textura senal_extintor          Texturas/senaleticas/extintor.png        1.0 recorte
+textura senal_luz_emergencia    Texturas/senaleticas/luz_emergencia.png  1.0 recorte
+textura senal_leyenda           Texturas/senaleticas/leyenda.png         1.0 recorte
+textura senal_zona_segura       Texturas/senaleticas/zona_segura.png     1.0 recorte

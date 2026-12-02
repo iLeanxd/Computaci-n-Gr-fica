@@ -1,0 +1,5 @@
+{
+  "name": "Escuela de Informática - Proyecto U3",
+  "description": "Gemelo digital 3D del pabellón universitario con navegación A*, NPCs conversacionales, simulación de sismo e incendio y modelo animado.",
+  "requestFramePermissions": ["microphone"]
+}
